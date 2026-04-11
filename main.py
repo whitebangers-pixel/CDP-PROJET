@@ -27,7 +27,7 @@ app.add_middleware(
 # ══════════════════════════════════════
 #  CONFIG SUPABASE
 # ══════════════════════════════════════
-DB_HOST     = os.getenv("DB_HOST",     "aws-0-eu-west-1.pooler.supabase.com")
+DB_HOST = os.getenv("DB_HOST", "aws-1-eu-west-1.pooler.supabase.com")
 DB_NAME     = os.getenv("DB_NAME",     "postgres")
 DB_USER     = os.getenv("DB_USER",     "postgres.jlpmpxmcexaffpqjyxlz")
 DB_PASSWORD = os.getenv("DB_PASSWORD", "tekojude2006@")
